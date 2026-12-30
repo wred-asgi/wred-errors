@@ -1,9 +1,9 @@
 # wred-errors
 
-Explicit exception mapping for async Wred handlers. Python 3.11+, Wred 0.13–0.15.
+Explicit exception mapping for async Wred handlers. Python 3.11+, Wred 0.13–0.16.
 
 ```sh
-pip install ./extensions/wred-errors
+pip install wred-errors
 ```
 
 ```python
